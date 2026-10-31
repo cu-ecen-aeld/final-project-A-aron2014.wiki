@@ -7,7 +7,7 @@ Eleven issues across three sprints: four in Sprint 1, three in Sprint 2, two in 
 ## Links
 
 - Project Overview: (https://github.com/cu-ecen-aeld/final-project-A-aron2014/wiki/Project-Overview)
-- GitHub Project board: (https://github.com/cu-ecen-aeld/final-project-A-aron2014)
+- GitHub Project board: (https://github.com/users/A-aron2014/projects/2)
 - Final project repository (Yocto build): (https://github.com/cu-ecen-aeld/final-project-A-aron2014)
 - `aesd-lidar-node` repository (ROS 2 package): (https://github.com/cu-ecen-aeld/final-project-A-aron2014)
 
