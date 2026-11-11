@@ -40,13 +40,13 @@ Sprint 1 proves the build, the board, and the lidar data path work before any RO
 
 ### #1 Yocto Wrynose build with meta-ros
 
-Set up a reproducible Yocto 6.0 Wrynose build for the Raspberry Pi 4 that includes ROS 2 Jazzy.
+Set up a reproducible Yocto 6.0 Wrynose build for the Raspberry Pi 4 that includes ROS 2 Lyrical.
 
 Definition of Done:
 
 - [ ] A `bitbake-setup` configuration in the final project repo pins the wrynose branches of openembedded-core, BitBake, meta-yocto, meta-raspberrypi, meta-openembedded, and meta-ros.
 - [ ] A build script runs the full build from a clean clone with one command, for `MACHINE = "raspberrypi4-64"`.
-- [ ] The image includes the ROS 2 Jazzy core packages and uses systemd as its init manager.
+- [ ] The image includes the ROS 2 Lyrical core packages and uses systemd as its init manager.
 - [ ] The Pi boots the image from SD card, accepts SSH, and runs `ros2 topic list` without errors.
 - [ ] Build time, host machine, and any workarounds are recorded in the issue.
 
