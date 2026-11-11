@@ -22,10 +22,10 @@ Eleven issues across three sprints: four in Sprint 1, three in Sprint 2, two in 
 
 | Target Milestone | Status | Owner | Issue | Blocked by |
 | --- | --- | --- | --- | --- |
-| Sprint 1 | ❌ Not started | Aaron | #1 Yocto Wrynose build with meta-ros ([Yocto Wrynose build with meta-ros](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/1)) | None |
-| Sprint 1 | 🔴 Blocked | Aaron | #2 meta-aesd layer and GPIO UART enable ([meta-aesd layer and GPIO UART enable](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/2)) | #1 |
-| Sprint 1 | ❌ Not started | Aaron | #3 Lidar wiring and raw data capture ([Lidar wiring and raw data capture](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/3)) | None |
-| Sprint 1 | ❌ Not started | Aaron | #4 STL-19P packet parser and Unity tests ([STL-19P packet parser and Unity tests](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/4)) | None |
+| Sprint 1 | ✔️  Not started | Aaron | #1 Yocto Wrynose build with meta-ros ([Yocto Wrynose build with meta-ros](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/1)) | None |
+| Sprint 1 | ✔️  Blocked | Aaron | #2 meta-aesd layer and GPIO UART enable ([meta-aesd layer and GPIO UART enable](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/2)) | #1 |
+| Sprint 1 | ➕ Not started | Aaron | #3 Lidar wiring and raw data capture ([Lidar wiring and raw data capture](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/3)) | None |
+| Sprint 1 | ➕ Not started | Aaron | #4 STL-19P packet parser and Unity tests ([STL-19P packet parser and Unity tests](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/4)) | None |
 | Sprint 2 | 🔴 Blocked | Aaron | #5 Serial reader thread and ring buffer (link TBD) | #3 |
 | Sprint 2 | 🔴 Blocked | Aaron | #6 ROS 2 node publishing LaserScan (link TBD) | #4, #5 |
 | Sprint 2 | 🔴 Blocked | Aaron | #7 Yocto recipe for the node and SDK workflow (link TBD) | #1, #6 |
