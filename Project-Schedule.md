@@ -26,9 +26,9 @@ Eleven issues across three sprints: four in Sprint 1, three in Sprint 2, two in 
 | Sprint 1 | ✔️  Blocked | Aaron | #2 meta-aesd layer and GPIO UART enable ([meta-aesd layer and GPIO UART enable](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/2)) | #1 |
 | Sprint 1 | ➕ Not started | Aaron | #3 Lidar wiring and raw data capture ([Lidar wiring and raw data capture](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/3)) | None |
 | Sprint 1 | ➕ Not started | Aaron | #4 STL-19P packet parser and Unity tests ([STL-19P packet parser and Unity tests](https://github.com/cu-ecen-aeld/final-project-A-aron2014/issues/4)) | None |
-| Sprint 2 | 🔴 Blocked | Aaron | #5 Serial reader thread and ring buffer ([Serial reader thread and ring buffer](https://github.com/A-aron2014/final-aesd-project-apineda/issues/5) | #3 |
-| Sprint 2 | 🔴 Blocked | Aaron | #6 ROS 2 node publishing LaserScan ([ROS 2 node publishing LaserScan](https://github.com/A-aron2014/final-aesd-project-apineda/issues/6) | #4, #5 |
-| Sprint 2 | 🔴 Blocked | Aaron | #7 Yocto recipe for the node and SDK workflow ([Yocto recipe for the node and SDK workflow](https://github.com/A-aron2014/final-aesd-project-apineda/issues/7) | #1, #6 |
+| Sprint 2 | 🔴 Blocked | Aaron | #5 Serial reader thread and ring buffer ([Serial reader thread and ring buffer](https://github.com/A-aron2014/final-aesd-project-apineda/issues/5)) | #3 |
+| Sprint 2 | 🔴 Blocked | Aaron | #6 ROS 2 node publishing LaserScan ([ROS 2 node publishing LaserScan](https://github.com/A-aron2014/final-aesd-project-apineda/issues/6)) | #4, #5 |
+| Sprint 2 | 🔴 Blocked | Aaron | #7 Yocto recipe for the node and SDK workflow ([Yocto recipe for the node and SDK workflow](https://github.com/A-aron2014/final-aesd-project-apineda/issues/7)) | #1, #6 |
 | Sprint 3 | 🔴 Blocked | Aaron | #8 systemd service and boot-time startup (link TBD) | #2, #7 |
 | Sprint 3 | 🔴 Blocked | Aaron | #9 Measurements, documentation, and demo (link TBD) | #8 |
 | Stretch | 🔴 Blocked | Aaron | #10 Docker deployment and native vs. container comparison (link TBD) | #8 |
