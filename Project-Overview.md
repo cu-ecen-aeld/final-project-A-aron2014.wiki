@@ -6,6 +6,10 @@ Oct 31, 2026 · @Aaron
 
 This project builds a custom Yocto Linux image for a Raspberry Pi 4 that runs ROS 2 natively, with no container, and publishes 360° scans from an LDROBOT D500 DTOF lidar as `sensor_msgs/LaserScan` messages. A C++ driver node reads the lidar over the Pi's GPIO UART, validates and assembles its packets into full revolutions, and publishes them at the sensor's nominal 10 Hz. systemd starts the node at boot, and a host laptop on the same network views the scans live in RViz2.
 
+**Diagram** 
+
+![[alt](https://github.com/cu-ecen-aeld/final-project-A-aron2014/blob/main/Lidar_Diagram.png)](url)
+
 **Goals**
 
 - A reproducible Yocto image (Wrynose: openembedded-core + meta-raspberrypi + meta-ros) defined entirely in layers and recipes in this repository.
