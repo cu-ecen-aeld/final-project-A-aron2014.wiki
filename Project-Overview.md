@@ -8,7 +8,7 @@ This project builds a custom Yocto Linux image for a Raspberry Pi 4 that runs RO
 
 **Diagram** 
 
-![https://github.com/cu-ecen-aeld/final-project-A-aron2014/blob/main/Lidar_Diagram.png]
+![alt](https://github.com/cu-ecen-aeld/final-project-A-aron2014/blob/main/Lidar_Diagram.png)
 
 **Goals**
 
