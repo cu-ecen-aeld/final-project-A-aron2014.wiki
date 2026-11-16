@@ -158,13 +158,8 @@ Individual project. Aaron ([A-aron2014](https://github.com/A-aron2014)) owns all
 
 ## Schedule Page
 
-Schedule page and GitHub Project board: link TBD. Work is split across three sprints of roughly 10–15 hours each, with the riskiest item, the first meta-ros build, at the start of Sprint 1.
+Schedule page and GitHub Project board: [https://github.com/users/A-aron2014/projects/2](url)
 
-| Sprint | Deliverables | Done when |
-| --- | --- | --- |
-| 1. Bring-up | Yocto image with meta-ros building for the Pi 4; GPIO UART enabled; lidar wired; userspace parser prototype; Unity tests for framing and CRC | Pi boots the custom image, `ros2` CLI runs on target, and the prototype prints valid packets from `/dev/ttyAMA0` |
-| 2. Driver node | rclcpp node with reader thread, ring buffer, scan assembly, `LaserScan` publisher; recipe in `meta-aesd`; Yocto SDK workflow | RViz2 on the host shows live scans from the Pi at about 10 Hz |
-| 3. Integration | systemd unit; parameters and launch file; boot-to-first-scan and CRC-error measurements; documentation and demo video. Stretch: Docker deployment with a native vs. container comparison; serdev kernel driver at `/dev/lidar0` | Power-on to scans on the host with no manual steps; results and demo posted to the wiki |
 
 ## Sources
 
