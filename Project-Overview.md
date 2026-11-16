@@ -158,7 +158,7 @@ Individual project. Aaron ([A-aron2014](https://github.com/A-aron2014)) owns all
 
 ## Schedule Page
 
-Schedule page and GitHub Project board: [https://github.com/users/A-aron2014/projects/2](url)
+Schedule page and GitHub Project board: [project schedule](https://github.com/users/A-aron2014/projects/2)
 
 
 ## Sources
