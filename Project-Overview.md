@@ -81,7 +81,7 @@ The lidar driver node is written relatively from scratch with components from ae
 | [RViz2](https://github.com/ros2/rviz) | Scan visualization on the host laptop only |
 | [meta-raspberrypi](https://github.com/agherzan/meta-raspberrypi) | Raspberry Pi 4 BSP layer |
 | [meta-openembedded](https://github.com/openembedded/meta-openembedded) | Dependency layers for meta-ros |
-| [zenoh-bridge-ros2dds](https://github.com/eclipse-zenoh/zenoh-plugin-ros2dds) | Not part of the original plan — added to tunnel DDS between the Pi and the host over a plain TCP connection. Prebuilt aarch64 binary on the Pi (own Yocto recipe, no Rust toolchain needed) and a docker-compose service on the host, sharing the RViz2 container's network namespace. Solves Docker Desktop's NAT getting in the way of plain DDS multicast discovery for the viewer. |
+| [zenoh-bridge-ros2dds](https://github.com/eclipse-zenoh/zenoh-plugin-ros2dds) | Not part of the original plan, but was added to tunnel DDS between the Pi and the host over a plain TCP connection. Prebuilt aarch64 binary on the Pi (own Yocto recipe, no Rust toolchain needed) and a docker-compose service on the host, sharing the RViz2 container's network namespace. Solves Docker Desktop's NAT getting in the way of plain DDS multicast discovery for the viewer. |
 | [ldlidar\_stl\_ros2](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros2) | Vendor ROS 2 driver; protocol reference and output comparison, not linked into this project |
 | [ldrobot-lidar-stl](https://github.com/pschatzmann/ldrobot-lidar-stl) | STL-19P / LD19 parser library; protocol reference only |
 | [STL-19P datasheet](https://files.waveshare.com/wiki/D500-LiDAR-Kit/LDROBOT_STL-19P_Datasheet_EN_v1.0%281%29.pdf) | Electrical, timing, and packet format specification |
