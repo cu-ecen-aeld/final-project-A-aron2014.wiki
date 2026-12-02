@@ -128,7 +128,7 @@ N/A. This project is not shared with another course, and it uses no components f
 ## Source Code Organization
 
 One repository, not the two originally planned. The ROS node and the kernel module both ended up living as subdirectories of this same final-project repository and fetch this repository by `SRCREV` rather than a separate one.
-
+```
 | Repository | Contents |
 | --- | --- |
 | This repository (`final-project-A-aron2014`) | This wiki, README, build scripts, `meta-lidar` (the Yocto layer: image recipe, ROS node recipe, kernel module recipe, Zenoh bridge recipe, systemd units, network config), `aesd-lidar-module/` (ROS node + parser library + tests), `aesd-lidar-driver/` (kernel module source), `meta-aesd` (older assignment layer, kept for one bbappend) |
@@ -153,7 +153,7 @@ aesd-lidar-module/
 aesd-lidar-driver/
 ├── main.c, aesdchar.h                  # chardev, scan queue, line discipline
 └── lidar_ioctl.h                       # ABI shared between kernel and userspace
-
+```
 ## Group Overview
 
 Individual project. Aaron ([A-aron2014](https://github.com/A-aron2014)) owns all work: Yocto image and layers, hardware bring-up, the lidar driver node, thedge, and tests.
