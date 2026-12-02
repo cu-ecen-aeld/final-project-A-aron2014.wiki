@@ -17,7 +17,6 @@ As a stretch goal, the same parser also runs inside a custom kernel module, reac
 - A reproducible Yocto image (Wrynose: openembedded-core + meta-raspberrypi + meta-ros) defined entirely in layers and recipes in this repository. **Done.**
 - A userspace lidar driver node: serial reader thread, packet framing and CRC check, full-scan assembly, `LaserScan` publisher. **Done.**
 - Hands-off startup: power on the Pi and scans appear on the host's `/scan` topic with no login or manual commands. **Done and verified**, including across the Zenoh bridge to the host.
-- Host-side unit tests for the packet parser. **Written (Unity, covers a valid packet, a bad CRC, resync after garbage, and scan wrap at 360°) but descoped from this submission for time**
 - Stretch: move packet parsing into a serdev kernel driver that exposes complete, timestamped scans at `/dev/lidar0`, with the ROS 2 node reading from it instead of the raw UART. **Partially done** See "Stretch goal: kernel module" below for the breakdown.
 - Stretch: package the same node as a Docker container (ROS 2 Lyrical, arm64), run it on the same Yocto image, and compare native and containerized deployment on boot-to-first-scan time, image size, and scan-to-host latency. **Not attempted**
 
