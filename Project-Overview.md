@@ -118,7 +118,6 @@ The project reuses four pieces of earlier assignment work directly and builds on
 - **meta-ros integration**: building a ROS 2 distribution and an ament\_cmake package as Yocto recipes.
 - **STL-19P binary protocol**: header sync, fixed-length packets, CRC-8 check, and interpolating per-point angles between each packet's start and end angle.
 - **Stretch: serdev kernel driver**: binding a driver to the UART through a device tree node, parsing packets in the kernel, and exposing timestamped scans at `/dev/lidar0` with blocking `read()`, `poll()`, and `ioctl()`.
-- **Stretch: containerized deployment**: adding Docker to the image through meta-virtualization, building an arm64 ROS 2 container, passing `/dev/ttyAMA0` into it, configuring host networking and shared memory so DDS discovery and transport behave as in the native build, and starting the container from systemd.
 
 ## Shared Material
 
@@ -132,7 +131,7 @@ Two code repositories: the course-created final project repository holds the Yoc
 | --- | --- |
 | Final project repo (course-created, link TBD) | This wiki, README, build scripts, a bitbake-setup configuration pinning openembedded-core, BitBake, meta-yocto, meta-raspberrypi, meta-openembedded, meta-ros, and the `meta-aesd` layer |
 | `aesd-lidar-node` (link TBD) | ROS 2 ament\_cmake package: driver node, parser library, Unity tests, launch and parameter files |
-| GitHub Project for scheduling (link TBD) | Public repository hosting the Projects board |
+| GitHub Project for scheduling (https://github.com/users/A-aron2014/projects/2) | Public repository hosting the Projects board |
 
 ```
 meta-aesd/
@@ -142,13 +141,12 @@ meta-aesd/
 ├── recipes-ros/aesd-lidar-node/
 │   ├── aesd-lidar-node_git.bb         # fetches aesd-lidar-node by SRCREV
 │   └── files/aesd-lidar-node.service
-└── recipes-kernel/lidar-serdev/       # stretch: out-of-tree kernel module
+
 
 aesd-lidar-node/
 ├── src/stl19p_parser.c                # framing, CRC-8, scan assembly
 ├── src/serial_port.c                  # termios setup, reader thread
 ├── src/lidar_node.cpp                 # rclcpp node, LaserScan publisher
-├── test/                              # Unity tests, host build
 └── launch/, config/
 ```
 
