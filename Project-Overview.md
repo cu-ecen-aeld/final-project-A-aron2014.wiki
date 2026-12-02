@@ -25,7 +25,7 @@ Production robots increasingly deploy ROS 2 natively on embedded Linux, with the
 
 ## Target Build System
 
-**Yocto 6.0 "Wrynose"**, the current LTS release, supported until April 2030 ([announcement](https://www.yoctoproject.org/?p=102509)), with ROS 2 Jazzy from meta-ros. Yocto is chosen over Buildroot because ROS 2 has a maintained Yocto layer, [meta-ros](https://github.com/ros/meta-ros), whose `meta-ros2-jazzy` layer has a [wrynose branch](https://layers.openembedded.org/layerindex/recipe/512902/); Buildroot has no maintained ROS 2 package set.
+**Yocto 6.0 "Wrynose"**, the current LTS release, supported until April 2030 ([announcement](https://www.yoctoproject.org/?p=102509)), with ROS 2 Lyrical from meta-ros. Yocto is chosen over Buildroot because ROS 2 has a maintained Yocto layer, [meta-ros](https://github.com/ros/meta-ros), whose `meta-ros2-jazzy` layer has a [wrynose branch](https://layers.openembedded.org/layerindex/recipe/512902/); Buildroot has no maintained ROS 2 package set.
 
 Wrynose deprecates the poky combo repository. Layers come directly from openembedded-core, BitBake, and meta-yocto, fetched and configured with the new `bitbake-setup` tool.
 
