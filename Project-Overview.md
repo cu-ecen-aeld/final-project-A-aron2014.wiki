@@ -1,6 +1,6 @@
 # Project Overview: ROS 2 Lidar Node on Embedded Linux
 
-Oct 31, 2026 · @Aaron
+Dec 1, 2026 · @Aaron
 
 ## Overview
 
