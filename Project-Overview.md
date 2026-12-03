@@ -36,7 +36,7 @@ The kernel module reuses the exact same parser/scan-assembly source as the users
 **Yocto 6.0 "Wrynose"**, the current LTS release, supported until April 2030 ([announcement](https://www.yoctoproject.org/?p=102509)), with **ROS 2 Lyrical** from meta-ros (`meta-ros2-lyrical`).  Yocto is chosen over Buildroot because ROS 2 has a maintained Yocto layer, [meta-ros](https://github.com/ros/meta-ros), with wrynose branch support; Buildroot has no maintained ROS 2 package set.
 
 Wrynose deprecates the poky combo repository. Layers come directly from openembedded-core, BitBake, and meta-yocto, fetched and configured with the new `bitbake-setup` tool.
-```
+
 | Layer / repository | Role |
 | --- | --- |
 | openembedded-core + BitBake | Core metadata and build engine |
