@@ -63,7 +63,7 @@ One Raspberry Pi 4 Model B and one LDROBOT D500 lidar kit, both sourced by me; n
 | Power | 5 V, 290 mA |
 | Host laptop | Runs RViz2, connected via a Zenoh bridge over the network |
 
-**Wiring and interface — GPIO UART was the plan; USB is what's actually used**
+**Wiring and interface: GPIO UART was the plan but USB is what's actually used due to timing constraints and hardware supplied**
 
 | Lidar pin | Signal | Raspberry Pi 4 header pin |
 | --- | --- | --- |
