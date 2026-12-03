@@ -175,3 +175,7 @@ Schedule page and GitHub Project board: [project schedule](https://github.com/us
 - [zenoh-plugin-ros2dds](https://github.com/eclipse-zenoh/zenoh-plugin-ros2dds): Zenoh bridge used for Pi-to-host DDS tunneling
 - [AESD Project Overview template](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview)
 - [AESD Supported Hardware Platforms](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms)
+
+## Future Work
+
+Future work on this project would include finishing the Kernel Module and fully incorporating a serdev approach with GPIO wiring of the Lidar. See [serdev kernel driver at /dev/lidar0](https://github.com/A-aron2014/final-aesd-project-apineda/issues/10). Additionally I would like to attempt incorporating a docker container inside of the yocto image. See [Docker deployment and native vs. container comparison](https://github.com/A-aron2014/final-aesd-project-apineda/issues/11)
