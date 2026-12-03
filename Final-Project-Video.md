@@ -3,9 +3,9 @@
 
 ## Video Outline
 This video demonstrates: 
- - Setup of the Yocto Image
- - Connecting to the Raspberry pi
- - Published Lidar scans in Rviz2
+ - Overview of the project layout
+ - Connecting to the Raspberry pi and reading system status
+ - Published Lidar scans in Rviz2 and subscriber node
 
 ## Challenges
 My most difficult challenges when implementing this project were: 
